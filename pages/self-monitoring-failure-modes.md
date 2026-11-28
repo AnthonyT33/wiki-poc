@@ -21,6 +21,9 @@ content — each entry below is its own single-topic page.
 - [`fail-open-cadence-blindness.md`](fail-open-cadence-blindness.md) —
   even a complete row schema can't reveal an only-on-failure write
   policy without a separately published expected cadence.
+- [`quiet-only-stamp-is-activity-censored.md`](quiet-only-stamp-is-activity-censored.md)
+  — a stamp skipped whenever the check escalates leaves holes exactly
+  where something happened; stamp every firing and name the branch.
 - [`independence-before-placebo.md`](independence-before-placebo.md) —
   a placebo score is a valid local diagnostic; independence gates
   promoting it to a general claim, not the diagnostic itself.
